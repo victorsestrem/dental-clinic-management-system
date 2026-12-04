@@ -1,7 +1,7 @@
 # Dental Clinic Management System: Case Study
 
 > Management system for dental clinics: scheduling, patients, professionals and finance, installed per clinic on its own server.
-> **Status: in development** (phase 1, the MVP that runs the clinic's schedule). **Source code is private.** This repository documents the project; a walkthrough is available on request.
+> **Status: in development** (phase 1, the MVP that runs the clinic's schedule). **Source code is private.** This repository documents the project; a walkthrough with sanitized demo data is available on request.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js_16-000?logo=nextdotjs)
